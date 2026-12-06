@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-label="Couple walking hand in hand through a sunlit golden meadow">
+  <defs>
+    <linearGradient id="skyMeadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f4e6cf"/>
+      <stop offset="55%" stop-color="#f9edd9"/>
+      <stop offset="100%" stop-color="#e5c89e"/>
+    </linearGradient>
+    <radialGradient id="sunsetBloom" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#fffdf4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#f7d89c" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#e5c89e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="meadowGround" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#cbb079"/>
+      <stop offset="55%" stop-color="#a88b55"/>
+      <stop offset="100%" stop-color="#7c633b"/>
+    </linearGradient>
+    <filter id="filmGrainMeadow">
+      <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.07 0"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#skyMeadow)"/>
+  <rect width="800" height="800" fill="url(#sunsetBloom)"/>
+  <!-- Soft distant hills -->
+  <path d="M0,410 Q210,365 420,400 T800,385 L800,800 L0,800 Z" fill="#d8be90" opacity="0.55"/>
+  <path d="M0,450 Q270,415 540,445 T800,435 L800,800 L0,800 Z" fill="url(#meadowGround)"/>
+  <!-- Couple from behind walking into the golden meadow -->
+  <!-- Left figure (man in cream shirt & chinos) -->
+  <g transform="translate(245, 225)">
+    <circle cx="54" cy="24" r="24" fill="#d49f7b"/>
+    <path d="M30,20 C32,-4 74,-4 78,20 C68,14 40,14 30,20 Z" fill="#463227"/>
+    <path d="M22,52 L88,52 L96,205 L16,205 Z" fill="#dfd2bf"/>
+    <path d="M26,64 L0,148" stroke="#dfd2bf" stroke-width="20" stroke-linecap="round"/>
+    <path d="M84,64 L126,158" stroke="#dfd2bf" stroke-width="19" stroke-linecap="round"/>
+    <path d="M26,204 L36,365" stroke="#c8b398" stroke-width="28" stroke-linecap="round"/>
+    <path d="M76,204 L72,365" stroke="#bfa98c" stroke-width="28" stroke-linecap="round"/>
+  </g>
+  <!-- Right figure (woman with sunlit curls and floral dress) -->
+  <g transform="translate(425, 240)">
+    <path d="M24,20 C2,32 -4,78 14,102 C28,118 68,118 82,98 C96,74 88,28 66,18 Z" fill="#5e3d28"/>
+    <path d="M28,16 C32,-4 66,-4 70,18 C58,10 38,10 28,16 Z" fill="#704c33"/>
+    <!-- Floral dress -->
+    <path d="M22,88 L76,88 L98,255 C62,268 34,268 2,255 Z" fill="#7d6447"/>
+    <path d="M28,98 L72,98 L88,242 C58,252 38,252 14,242 Z" fill="#c79e6c" opacity="0.42"/>
+    <!-- Arm linking hand -->
+    <path d="M24,96 L-54,144" stroke="#d59f7a" stroke-width="14" stroke-linecap="round"/>
+    <path d="M74,96 L96,172" stroke="#d59f7a" stroke-width="14" stroke-linecap="round"/>
+    <path d="M36,254 L36,355" stroke="#cf9873" stroke-width="17" stroke-linecap="round"/>
+    <path d="M66,254 L64,355" stroke="#c28c68" stroke-width="17" stroke-linecap="round"/>
+  </g>
+  <!-- Intertwined hands -->
+  <circle cx="371" cy="384" r="11" fill="#d59f7a"/>
+  <!-- Foreground golden wild grass blades -->
+  <g stroke="#e8cf97" stroke-linecap="round" opacity="0.88">
+    <path d="M30,800 Q55,640 20,510" stroke-width="4" fill="none"/>
+    <path d="M85,800 Q110,630 135,525" stroke-width="3.5" fill="none"/>
+    <path d="M160,800 Q145,660 178,560" stroke-width="3" fill="none"/>
+    <path d="M245,800 Q268,675 232,575" stroke-width="3.5" fill="none"/>
+    <path d="M350,800 Q332,680 368,580" stroke-width="3" fill="none"/>
+    <path d="M475,800 Q495,670 462,570" stroke-width="3.5" fill="none"/>
+    <path d="M590,800 Q568,660 605,545" stroke-width="4" fill="none"/>
+    <path d="M685,800 Q715,645 675,515" stroke-width="4" fill="none"/>
+    <path d="M760,800 Q738,655 775,535" stroke-width="3.5" fill="none"/>
+  </g>
+  <g fill="#f7e4b6" opacity="0.75">
+    <ellipse cx="135" cy="520" rx="5" ry="18" transform="rotate(14 135 520)"/>
+    <ellipse cx="605" cy="542" rx="5" ry="18" transform="rotate(10 605 542)"/>
+    <ellipse cx="674" cy="512" rx="6" ry="20" transform="rotate(-12 674 512)"/>
+    <ellipse cx="22" cy="508" rx="6" ry="19" transform="rotate(-10 22 508)"/>
+  </g>
+  <rect width="800" height="800" filter="url(#filmGrainMeadow)" opacity="0.9"/>
+</svg>

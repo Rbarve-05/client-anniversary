@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-label="Couple embracing under warm golden string fairy lights at dusk">
+  <defs>
+    <linearGradient id="duskSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3d333b"/>
+      <stop offset="52%" stop-color="#6b5050"/>
+      <stop offset="100%" stop-color="#c28e67"/>
+    </linearGradient>
+    <radialGradient id="fairyBloom" cx="50%" cy="28%" r="52%">
+      <stop offset="0%" stop-color="#ffe7aa" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#6b5050" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="filmGrainLights">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.075 0"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#duskSky)"/>
+  <rect width="800" height="800" fill="url(#fairyBloom)"/>
+  <!-- Terrace railing & soft distant glow -->
+  <rect x="0" y="610" width="800" height="190" fill="#2d2326"/>
+  <line x1="0" y1="610" x2="800" y2="610" stroke="#4a383a" stroke-width="10"/>
+  <!-- Soft bokeh spheres -->
+  <circle cx="145" cy="240" r="24" fill="#ffe6a8" opacity="0.22"/>
+  <circle cx="670" cy="285" r="30" fill="#ffd991" opacity="0.2"/>
+  <circle cx="235" cy="360" r="18" fill="#ffe6a8" opacity="0.18"/>
+  <circle cx="595" cy="400" r="20" fill="#ffe6a8" opacity="0.18"/>
+  <!-- String fairy lights draped overhead -->
+  <path d="M-10,120 Q210,235 420,145 T810,130" fill="none" stroke="#362b2c" stroke-width="3"/>
+  <path d="M-10,195 Q280,115 510,220 T810,185" fill="none" stroke="#362b2c" stroke-width="2.5"/>
+  <!-- Glowing bulbs -->
+  <g>
+    <circle cx="95" cy="165" r="18" fill="#ffe29a" opacity="0.32"/><circle cx="95" cy="165" r="7" fill="#fff7dd"/>
+    <circle cx="215" cy="182" r="22" fill="#ffe29a" opacity="0.36"/><circle cx="215" cy="182" r="8" fill="#fff7dd"/>
+    <circle cx="345" cy="162" r="20" fill="#ffe29a" opacity="0.34"/><circle cx="345" cy="162" r="7" fill="#fff7dd"/>
+    <circle cx="465" cy="148" r="22" fill="#ffe29a" opacity="0.38"/><circle cx="465" cy="148" r="8" fill="#fff7dd"/>
+    <circle cx="585" cy="164" r="20" fill="#ffe29a" opacity="0.34"/><circle cx="585" cy="164" r="7" fill="#fff7dd"/>
+    <circle cx="705" cy="150" r="18" fill="#ffe29a" opacity="0.32"/><circle cx="705" cy="150" r="7" fill="#fff7dd"/>
+    <circle cx="155" cy="158" r="16" fill="#ffe29a" opacity="0.28"/><circle cx="155" cy="158" r="6" fill="#fff7dd"/>
+    <circle cx="290" cy="146" r="18" fill="#ffe29a" opacity="0.3"/><circle cx="290" cy="146" r="6" fill="#fff7dd"/>
+    <circle cx="520" cy="212" r="20" fill="#ffe29a" opacity="0.34"/><circle cx="520" cy="212" r="7" fill="#fff7dd"/>
+    <circle cx="645" cy="204" r="18" fill="#ffe29a" opacity="0.3"/><circle cx="645" cy="204" r="6" fill="#fff7dd"/>
+  </g>
+  <!-- Couple embracing warmly -->
+  <g transform="translate(305, 290)">
+    <!-- Left partner -->
+    <circle cx="58" cy="26" r="24" fill="#c99575"/>
+    <path d="M35,20 C38,-2 78,-2 82,20 C72,12 44,12 35,20 Z" fill="#35251f"/>
+    <path d="M24,54 L94,54 L106,320 L18,320 Z" fill="#463e45"/>
+    <!-- Right partner -->
+    <g transform="translate(68, 24)">
+      <path d="M22,16 C6,28 8,72 22,90 C42,102 72,96 80,78 C88,56 80,20 56,12 Z" fill="#4b3022"/>
+      <path d="M12,72 L78,72 L96,298 L4,298 Z" fill="#d8b99c"/>
+    </g>
+    <!-- Arms wrapped in embrace -->
+    <path d="M76,78 Q128,108 134,158" stroke="#463e45" stroke-width="22" stroke-linecap="round" fill="none"/>
+    <path d="M98,118 Q62,92 48,74" stroke="#d8b99c" stroke-width="15" stroke-linecap="round" fill="none"/>
+  </g>
+  <rect width="800" height="800" filter="url(#filmGrainLights)" opacity="0.9"/>
+</svg>

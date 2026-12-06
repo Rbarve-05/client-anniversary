@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-label="Cozy Sunday morning coffee table with two latte mugs and a handwritten note">
+  <defs>
+    <linearGradient id="linenTable" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2e8d9"/>
+      <stop offset="55%" stop-color="#e4d4be"/>
+      <stop offset="100%" stop-color="#cbb498"/>
+    </linearGradient>
+    <linearGradient id="sunBeamCoffee" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff8ea" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#f9e3be" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#cbb498" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="filmGrainCoffee">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.065 0"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#linenTable)"/>
+  <!-- Warm diagonal window sunlight beam -->
+  <polygon points="0,0 520,0 800,620 260,800 0,560" fill="url(#sunBeamCoffee)"/>
+  <!-- Linen fold lines -->
+  <path d="M0,190 Q360,210 800,150" fill="none" stroke="#d5c1a8" stroke-width="4" opacity="0.45"/>
+  <path d="M0,650 Q420,625 800,685" fill="none" stroke="#b9a083" stroke-width="5" opacity="0.35"/>
+  <!-- Small vintage plate with croissant -->
+  <g transform="translate(525, 505)">
+    <ellipse cx="14" cy="18" rx="135" ry="118" fill="#9a8066" opacity="0.26"/>
+    <circle cx="0" cy="0" r="128" fill="#fbf7f0" stroke="#e4dacb" stroke-width="4"/>
+    <circle cx="0" cy="0" r="95" fill="none" stroke="#e8dfd2" stroke-width="2"/>
+    <!-- Croissant -->
+    <path d="M-62,18 C-48,-36 32,-42 64,12 C42,32 18,36 -8,34 C-32,34 -50,28 -62,18 Z" fill="#c98b4b"/>
+    <path d="M-38,14 C-24,-20 20,-24 42,8" fill="none" stroke="#9e632b" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-12,18 C0,-12 18,-10 24,14" fill="none" stroke="#9e632b" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- Left ceramic mug -->
+  <g transform="translate(275, 295)">
+    <ellipse cx="16" cy="22" rx="108" ry="102" fill="#8b7057" opacity="0.25"/>
+    <path d="M-92,0 C-134,-6 -134,38 -90,34" fill="none" stroke="#f7f2e8" stroke-width="18" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="96" fill="#f7f2e8" stroke="#dfd4c4" stroke-width="4"/>
+    <circle cx="0" cy="0" r="78" fill="#7c5234"/>
+    <!-- Latte art heart -->
+    <path d="M0,26 C-34,2 -36,-32 -12,-34 C-2,-34 0,-22 0,-22 C0,-22 2,-34 12,-34 C36,-32 34,2 0,26 Z" fill="#f3e7d5"/>
+  </g>
+  <!-- Right ceramic mug -->
+  <g transform="translate(520, 260)">
+    <ellipse cx="18" cy="22" rx="106" ry="100" fill="#8b7057" opacity="0.24"/>
+    <path d="M90,-10 C134,-14 134,30 90,26" fill="none" stroke="#ebe1d2" stroke-width="18" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="94" fill="#ebe1d2" stroke="#d5c6b2" stroke-width="4"/>
+    <circle cx="0" cy="0" r="76" fill="#6d462b"/>
+    <!-- Latte art leaf/rosetta -->
+    <path d="M0,28 C-28,6 -28,-28 0,-32 C28,-28 28,6 0,28 Z" fill="#efe2cf"/>
+    <path d="M0,28 L0,-30" stroke="#6d462b" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- Small folded handwritten note & red gingham napkin accent -->
+  <g transform="translate(175, 510) rotate(-11)">
+    <rect x="10" y="12" width="195" height="145" rx="3" fill="#8c735a" opacity="0.24"/>
+    <rect x="0" y="0" width="195" height="145" rx="3" fill="#fcf8f0" stroke="#e8dfd0" stroke-width="2"/>
+    <path d="M28,45 Q75,38 145,46 M28,74 Q92,68 158,76 M28,103 Q70,99 112,104" fill="none" stroke="#6c594b" stroke-width="3" stroke-linecap="round" opacity="0.58"/>
+    <!-- Tiny inked heart on note -->
+    <path d="M148,112 C139,104 139,95 145,95 C148,95 148,98 148,98 C148,98 148,95 151,95 C157,95 157,104 148,112 Z" fill="#b92b27"/>
+  </g>
+  <!-- Wildflower sprig -->
+  <g transform="translate(135, 130) rotate(22)">
+    <path d="M0,130 Q18,65 10,0" fill="none" stroke="#6d7c58" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="10" cy="4" r="12" fill="#fbf6eb"/>
+    <circle cx="10" cy="4" r="5" fill="#d9a44e"/>
+    <circle cx="28" cy="46" r="10" fill="#fbf6eb"/>
+    <circle cx="28" cy="46" r="4" fill="#d9a44e"/>
+  </g>
+  <rect width="800" height="800" filter="url(#filmGrainCoffee)" opacity="0.9"/>
+</svg>

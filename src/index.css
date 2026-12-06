@@ -1,0 +1,134 @@
+@import "tailwindcss";
+@source not "../.agents";
+
+@layer base {
+  :root {
+    --paper-ivory: #f4eee2;
+    --paper-cream: #fbf8f1;
+    --paper-aged: #e8dcc8;
+    --ink-charcoal: #2a221d;
+    --ink-sepia: #5c4e43;
+    --ink-muted: #8a796b;
+    --gingham-red: #b92b27;
+    --gingham-soft: #d64e49;
+    --tape-buff: rgba(242, 232, 198, 0.86);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    background-color: var(--paper-ivory);
+    color: var(--ink-charcoal);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+    font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    background-color: var(--paper-ivory);
+    color: var(--ink-charcoal);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Accessible focus ring styled like warm crimson ink */
+  :focus-visible {
+    outline: 2px dashed #b92b27;
+    outline-offset: 3px;
+  }
+}
+
+/* Handwritten and vintage typography helpers */
+.font-script {
+  font-family: 'Homemade Apple', 'Caveat', cursive;
+}
+
+.font-handwriting {
+  font-family: 'Caveat', cursive;
+}
+
+.font-serif-vintage {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-typewriter {
+  font-family: 'Special Elite', 'Courier New', monospace;
+}
+
+/* Realistic crumpled ivory paper background inspired by handmade stationery */
+.crumpled-paper-bg {
+  background-color: #f3ece0;
+  background-image:
+    radial-gradient(ellipse at 18% 15%, rgba(255, 253, 248, 0.85) 0%, transparent 45%),
+    radial-gradient(ellipse at 84% 22%, rgba(226, 211, 188, 0.55) 0%, transparent 48%),
+    radial-gradient(ellipse at 65% 78%, rgba(255, 251, 244, 0.72) 0%, transparent 50%),
+    radial-gradient(ellipse at 15% 85%, rgba(219, 202, 178, 0.5) 0%, transparent 46%),
+    linear-gradient(128deg, rgba(255, 255, 255, 0.4) 0%, rgba(210, 192, 168, 0.25) 38%, rgba(255, 252, 246, 0.35) 55%, rgba(204, 185, 158, 0.28) 100%),
+    linear-gradient(42deg, rgba(205, 187, 162, 0.22) 0%, transparent 32%, rgba(255, 253, 249, 0.45) 48%, rgba(212, 195, 170, 0.24) 72%, transparent 100%);
+}
+
+/* Crisp stationery sheet with subtle inner fold highlights */
+.stationery-sheet {
+  background-color: #fcf9f3;
+  background-image:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.75) 0%, rgba(242, 234, 220, 0.35) 48%, rgba(252, 248, 240, 0.65) 65%, rgba(235, 225, 208, 0.4) 100%);
+  box-shadow:
+    0 2px 6px rgba(62, 46, 33, 0.08),
+    0 14px 32px -8px rgba(56, 40, 28, 0.2),
+    inset 0 0 24px rgba(228, 214, 193, 0.32);
+}
+
+/* Lined love letter stationery */
+.lined-letter-paper {
+  background-color: #fbf7ee;
+  background-image:
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      transparent 35px,
+      rgba(176, 154, 130, 0.24) 35px,
+      rgba(176, 154, 130, 0.24) 36px
+    );
+  box-shadow:
+    0 4px 10px rgba(60, 44, 30, 0.08),
+    0 18px 38px -10px rgba(52, 36, 24, 0.22),
+    inset 0 0 30px rgba(223, 208, 185, 0.3);
+}
+
+/* Realistic Polaroid print shadow */
+.polaroid-shadow {
+  box-shadow:
+    0 3px 8px rgba(48, 35, 24, 0.14),
+    0 16px 28px -10px rgba(42, 30, 20, 0.26);
+}
+
+/* Torn masking tape edge texture */
+.masking-tape-surface {
+  background: linear-gradient(
+    90deg,
+    rgba(239, 228, 190, 0.84) 0%,
+    rgba(247, 239, 208, 0.92) 48%,
+    rgba(236, 223, 182, 0.85) 100%
+  );
+  box-shadow:
+    0 2px 5px rgba(65, 48, 32, 0.14),
+    inset 0 0 6px rgba(255, 255, 255, 0.4);
+  clip-path: polygon(
+    2% 4%, 98% 0%, 100% 18%, 97% 36%, 100% 54%, 98% 78%, 99% 96%,
+    2% 100%, 0% 80%, 3% 58%, 0% 35%, 2% 18%
+  );
+}
+
+/* Kraft paper tab & envelope texture */
+.kraft-paper {
+  background-color: #e9dac3;
+  background-image:
+    radial-gradient(circle at 25% 25%, rgba(255, 249, 238, 0.5) 0%, transparent 55%),
+    radial-gradient(circle at 80% 75%, rgba(196, 173, 142, 0.35) 0%, transparent 60%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
